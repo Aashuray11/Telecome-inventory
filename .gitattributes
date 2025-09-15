@@ -1,0 +1,29 @@
+# Enforce consistent line endings (LF) in repo
+* text=auto eol=lf
+
+# Mark common binary types to prevent line ending changes
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary
+*.gz binary
+*.tgz binary
+*.bz2 binary
+*.7z binary
+*.pdf binary
+*.mp4 binary
+*.mov binary
+*.exe binary
+*.dll binary
+
+# Lockfiles keep original endings
+package-lock.json text eol=lf
+
+# Shell / scripts
+*.sh text eol=lf
+*.ps1 text eol=lf
+
+# Keep Windows batch with CRLF if desired (uncomment below)
+#*.bat text eol=crlf

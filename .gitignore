@@ -1,0 +1,93 @@
+# ---- General ----
+.DS_Store
+Thumbs.db
+*.log
+logs/
+*.tmp
+*.swp
+*.swo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- Environment / Secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- Node / Dependencies ----
+node_modules/
+**/node_modules/
+
+# ---- Build Outputs ----
+dist/
+build/
+.out/
+.next/
+coverage/
+.cache/
+.temp/
+.tmp/
+
+# ---- Vite / React ----
+frontend/dist/
+frontend/.vite/
+.vite/
+
+# ---- Logs & Reports ----
+report-[0-9]*.json
+coverage-final.json
+nyc-output/
+
+# ---- OS / Editor ----
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.vscode-test/
+*.code-workspace
+
+# ---- TypeScript ----
+*.tsbuildinfo
+
+# ---- Mongo / Data dumps ----
+dump/
+*.bson
+*.wt
+
+# ---- Optional: local database storage (uncomment if created) ----
+# data/
+
+# ---- Temporary uploads ----
+uploads/
+
+# ---- Lockfiles (allow only one, keep others ignored) ----
+# If you prefer a single lock file, uncomment the rest
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ---- Misc ----
+*.tgz
+*.zip
+
+# ---- Windows ----
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---- Runtime pid / cache ----
+*.pid
+.pnp.*
+
+# ---- ESLint / cache ----
+.eslintcache
+
+# ---- Storybook / if added later ----
+.storybook-out/
+
+# ---- Coverage ----
+coverage/
+
+# ---- Environment specific ----
+.azure/
